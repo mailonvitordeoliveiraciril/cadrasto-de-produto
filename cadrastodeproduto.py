@@ -14,4 +14,7 @@ def salvar_produto(produto):
 
 def lista_produto():
     try
-        witch open("produto.txt", "r", encoding="utf-8")
+        with open("produto.txt", "r", encoding="utf-8") as arquivo:
+            for linha in arquivo:
+                nome, preço, categoria = linha.strip().split(";")
+                print
